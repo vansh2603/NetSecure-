@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetSecure</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="logo">🛡️</div>
+        <div>
+            <h2>NetSecure</h2>
+            <p>Intelligent Web Protection</p>
+        </div>
+        <span class="live">LIVE</span>
+    </header>
+
+    <section class="manual-scan">
+        <h3>🔍 Manual URL Scanner</h3>
+        <input
+            type="text"
+            id="manualUrl"
+            placeholder="Paste a website URL..."
+        >
+        <button id="scanButton">Scan URL</button>
+        <p id="scanMessage">Check suspicious links without visiting them.</p>
+    </section>
+
+    <section class="website">
+        <span>CURRENT WEBSITE</span>
+        <h3 id="domain">Detecting website...</h3>
+    </section>
+
+    <section class="result">
+        <div class="score-circle" id="scoreCircle">
+            <div>
+                <h1 id="score">--</h1>
+                <small>RISK SCORE</small>
+            </div>
+        </div>
+
+        <h2 id="status">Waiting for scan</h2>
+        <p id="message">Your website security report will appear here.</p>
+    </section>
+
+    <section class="threats">
+        <h3>🧬 Threat DNA Analysis</h3>
+        <div id="findings">
+            <p>Waiting for security analysis...</p>
+        </div>
+    </section>
+
+    <footer>
+        <span>NETSECURE SECURITY ENGINE</span>
+        <span>REAL-TIME PROTECTION</span>
+    </footer>
+
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>
